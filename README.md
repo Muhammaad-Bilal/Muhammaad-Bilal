@@ -9,7 +9,7 @@ Here are some ideas to get you started:
 - 📫 How to reach me:
 - Facebook -->  https://www.facebook.com/share/19QaxwR3eX/
 - Instagram --> https://www.instagram.com/__cyberverse?igsi=MTRweXJ3ZWFnbXJiaA==
-- Linkdin -->   www.linkedin.com/in/muhammaad-bilal
-- Discord --> https://discord.gg/Wm0jcZnjE
+- Linkdin -->   https://www.linkedin.com/company/initialscyberverse
+- Discord -->   https://discord.gg/VYCjzqfts
 - 😄 Pronouns: he/him
 
